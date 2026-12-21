@@ -37,8 +37,8 @@ jobs:
       - name: 공개 사이트 파일을 모읍니다.
         run: |
           mkdir -p _site
-          cp CNAME index.html about.html brand.html style.css guide.css script.js typing-core.mjs settings.mjs typing-guide.mjs practice-history.mjs korean-literature.mjs Gungsuh-Regular.woff2 Gungsuh-OFL.txt _site/
-          cp robots.txt f7aec28b515c4fe28479107b0a78b8d0.txt _site/
+          cp CNAME index.html about.html brand.html style.css guide.css script.js typing-core.mjs settings.mjs typing-guide.mjs practice-history.mjs korean-literature.mjs Gungsuh-Regular.woff2 Gungsuh-OFL.txt favicon.svg _site/
+          cp robots.txt f7aec28b515c4fe28479107b0a78b8d0.txt llms.txt llms-full.txt _site/
           cp practice-works.mjs _site/
           node scripts/build-search-pages.mjs _site
         
