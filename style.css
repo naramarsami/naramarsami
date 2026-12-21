@@ -265,7 +265,6 @@ main {
     display: inline-block;
 }
 
-
 .sentence-line span:not(.word) {
     position: relative;
 }
